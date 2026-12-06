@@ -30,7 +30,7 @@
     "commands": [
       {
         "command": "pyprojects.create",
-        "title": "Pyprojects: Create new template."
+        "title": "Pyprojects: Create new project from template."
       },
       {
         "command": "pyprojects.getTemplatesDirectory",
